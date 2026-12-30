@@ -1,0 +1,215 @@
+
+/* General Page Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #080d1b, #101a30, #080d1b);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+
+/* Main Container */
+
+.login {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+}
+
+
+/* Header Section */
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.header p {
+    color: #9caec9;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* Form Container */
+
+.form-container {
+    background: #172238;
+    padding: 35px 40px;
+    border: 1px solid #293c5b;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+
+/* Form Heading */
+
+form legend {
+    font-size: 21px;
+    font-weight: 600;
+    color: #60a5fa;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+form h1 {
+    margin-bottom: 10px;
+}
+
+
+/* Labels */
+
+.form-label {
+    color: #dbe5f3;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+
+/* Input and Select Fields */
+
+.form-control {
+    background-color: #0e192d;
+    border: 1px solid #344663;
+    color: #ffffff;
+    border-radius: 7px;
+    padding: 11px 13px;
+    font-size: 14px;
+    min-height: 45px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background-color: #0e192d;
+    color: #ffffff;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: #8292aa;
+}
+
+select.form-control option {
+    background-color: #172238;
+    color: #ffffff;
+}
+
+select.form-control option:disabled {
+    color: #8292aa;
+}
+
+
+/* Submit Button */
+
+.btn.btn-primary {
+    width: 100%;
+    background: #2563eb;
+    border: none;
+    border-radius: 7px;
+    padding: 13px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-top: 12px;
+    transition: all 0.3s ease;
+}
+
+.btn.btn-primary:hover {
+    background: #1d4ed8;
+    box-shadow: 0 5px 18px rgba(37, 99, 235, 0.3);
+    transform: translateY(-2px);
+}
+
+
+/* Prediction Result Card */
+
+.result-card {
+    background: #0e192d;
+    border: 1px solid #3b82f6;
+    border-radius: 10px;
+    padding: 22px;
+    text-align: center;
+    margin-top: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.result-heading {
+    color: #60a5fa;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.result-card h2 {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.result-card p:last-child {
+    color: #9caec9;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #71819a;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 576px) {
+
+    body {
+        padding: 25px 12px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .header p {
+        font-size: 13px;
+    }
+
+    .form-container {
+        padding: 25px 18px;
+    }
+
+    form legend {
+        font-size: 18px;
+    }
+
+    .result-card h2 {
+        font-size: 27px;
+    }
+}
